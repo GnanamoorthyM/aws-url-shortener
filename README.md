@@ -26,3 +26,6 @@ Client → API Gateway → Lambda → DynamoDB
 ## Author
 
 Sarathi
+## Live Demo
+
+[Open URL Shortener](https://d7cmhqo089.execute-api.us-east-1.amazonaws.com/prod/qXnxIn)
